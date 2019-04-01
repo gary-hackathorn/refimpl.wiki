@@ -9,3 +9,6 @@
 # EFI Boot - Windows to Go
 
 [WinToUSB Tutorial](https://www.easyuefi.com/wintousb/resource/run-windows-to-go-on-mac.html)
+
+# Bootcamp
+[Fusion Drive/iMac](https://discussions.apple.com/thread/8171654)
