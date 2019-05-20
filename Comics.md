@@ -1,0 +1,1 @@
+[The Age of Bronze 33 issues](https://getcomics.info/?s=The+Age+of+Bronze)
