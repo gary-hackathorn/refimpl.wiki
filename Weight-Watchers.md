@@ -3,3 +3,4 @@
 * [Another article on WW and Diabetes](https://www.verywellhealth.com/weight-watchers-and-diabetes-1087704)
 * [Smart Points Calculation](http://calorielab.com/news/2015/10/08/weight-watchers-pointsplus-formula/)
 * [WW BMI Calculator](https://www.weightwatchers.com/us/science-center/BMI)
+* [Anarexia and Weight Loose](https://www.psychologytoday.com/us/blog/eating-mindfully/201704/is-anorexia-the-latest-treatment-obesity)
