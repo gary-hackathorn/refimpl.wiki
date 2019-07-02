@@ -6,3 +6,4 @@
 * [Anarexia and Weight Loose](https://www.psychologytoday.com/us/blog/eating-mindfully/201704/is-anorexia-the-latest-treatment-obesity)
 * [WW and Eating Disorders Blog Entry](https://www.recoverywarriors.com/how-weight-watchers-fueled-eating-disorder/)
 * [Third Party desccription of WW Diabetes Program](https://www.verywellhealth.com/weight-watchers-and-diabetes-1087704)
+* [Another Diabetes and WW article](https://wonkypie.com/weight-watchers-diabetes/)
